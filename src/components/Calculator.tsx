@@ -10,15 +10,14 @@ function Calculator() {
   const tipAmount = people > 0 ? (bill * (tipPercentage / 100)) / people : 0;
   const totalAmount =
     people > 0 ? (bill + bill * (tipPercentage / 100)) / people : 0;
-    function handleReset() {
-  setBill(0);
-  setTipPercentage(0);
-  setPeople(1);
-}
+  function handleReset() {
+    setBill(0);
+    setTipPercentage(0);
+    setPeople(1);
+  }
 
   return (
-    <section>
-      <h2>Calculator</h2>
+    <section className="grid w-full max-w-4xl grid-cols-1 gap-8 rounded-3xl bg-white p-6 shadow-xl md:grid-cols-2 md:p-8">
       <InputSection
         bill={bill}
         setBill={setBill}
@@ -27,12 +26,13 @@ function Calculator() {
         people={people}
         setPeople={setPeople}
       />
-
-      <ResultsSection tipAmount={tipAmount} totalAmount={totalAmount} handleReset={handleReset} />
+      <ResultsSection
+        tipAmount={tipAmount}
+        totalAmount={totalAmount}
+        handleReset={handleReset}
+      />
     </section>
   );
 }
-
-
 
 export default Calculator;

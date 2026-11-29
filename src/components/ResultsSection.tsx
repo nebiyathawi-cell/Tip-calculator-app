@@ -1,13 +1,11 @@
 import TipAmount from "./TipAmount";
 import TotalAmount from "./TotalAmount";
 import ResetButton from "./ResetButton";
- type ResultsSectionProps = {
+type ResultsSectionProps = {
   tipAmount: number;
   totalAmount: number;
   handleReset: () => void;
 };
-
-
 
 function ResultsSection({
   tipAmount,
@@ -15,14 +13,14 @@ function ResultsSection({
   handleReset,
 }: ResultsSectionProps) {
   return (
-    <section>
+    <section className="flex flex-col justify-between rounded-2xl bg-[#00494d] p-6 text-white md:p-8">
       <h2>Results</h2>
 
       <TipAmount amount={tipAmount} />
       <TotalAmount amount={totalAmount} />
-      <ResetButton handleReset ={handleReset}/>
+      <ResetButton handleReset={handleReset} />
     </section>
   );
 }
 
-export default ResultsSection
+export default ResultsSection;
