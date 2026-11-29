@@ -4,18 +4,19 @@ import ResetButton from "./ResetButton";
  type ResultsSectionProps = {
   tipAmount: number;
   totalAmount: number;
+  handleReset: () => void;
 };
 
 
 
-function ResultsSection({ tipAmount, totalAmount }: ResultsSectionProps) {
+function ResultsSection({ tipAmount, totalAmount handleReset, }: ResultsSectionProps) {
   return (
     <section>
       <h2>Results</h2>
 
       <TipAmount amount={tipAmount} />
       <TotalAmount amount={totalAmount} />
-      <ResetButton />
+      <ResetButton handleReset ={handleReset}/>
     </section>
   );
 }
