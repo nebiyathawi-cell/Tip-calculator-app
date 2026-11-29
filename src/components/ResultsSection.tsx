@@ -9,7 +9,11 @@ import ResetButton from "./ResetButton";
 
 
 
-function ResultsSection({ tipAmount, totalAmount handleReset, }: ResultsSectionProps) {
+function ResultsSection({
+  tipAmount,
+  totalAmount,
+  handleReset,
+}: ResultsSectionProps) {
   return (
     <section>
       <h2>Results</h2>

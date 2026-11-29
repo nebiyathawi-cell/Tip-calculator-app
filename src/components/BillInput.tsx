@@ -13,7 +13,7 @@ function BillInput({ bill, setBill }: BillInputProps) {
   id="bill"
   type="number"
   placeholder="0"
-  value={bill}
+ value={bill === 0 ? "" : bill}
   onChange={(event) => setBill(Number(event.target.value))}
 />
     </div>
