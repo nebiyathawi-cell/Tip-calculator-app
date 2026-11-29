@@ -7,7 +7,7 @@ function ResetButton({ handleReset }: ResetButtonProps) {
     <button
       type="button"
       onClick={handleReset}
-      className="mt-auto w-full rounded-md bg-[#26c0ab] py-3 font-bold uppercase text-[#00494d] transition hover:bg-[#9fe8df]"
+      className="mt-auto w-full cursor-pointer rounded-md bg-[#26c0ab] py-3 font-bold uppercase text-[#00494d] transition hover:bg-[#9fe8df]"
     >
       Reset
     </button>

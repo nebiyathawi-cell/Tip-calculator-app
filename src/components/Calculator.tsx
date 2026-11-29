@@ -17,7 +17,7 @@ function Calculator() {
   }
 
   return (
-    <section className="grid w-full max-w-4xl grid-cols-1 gap-8 rounded-3xl bg-white p-6 shadow-xl md:grid-cols-2 md:p-8">
+   <section className="m-auto grid w-full max-w-4xl grid-cols-1 gap-8 rounded-3xl bg-white p-6 shadow-xl md:grid-cols-2 md:p-8">
       <InputSection
         bill={bill}
         setBill={setBill}

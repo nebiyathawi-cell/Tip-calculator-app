@@ -31,7 +31,7 @@ function TipSelector({ tipPercentage, setTipPercentage }: TipSelectorProps) {
         placeholder="Custom"
         value={tipPercentage === 0 ? "" : tipPercentage}
         onChange={(event) => setTipPercentage(Number(event.target.value))}
-        className="min-w-0 rounded-md bg-[#f3f8fb] px-2 py-2 text-center font-bold text-[#00494d] outline-none focus:ring-2 focus:ring-[#26c0ab]"
+        className="min-w-0 cursor-pointer rounded-md bg-[#f3f8fb] px-2 py-2 text-center font-bold text-[#00494d] outline-none focus:ring-2 focus:ring-[#26c0ab]"
       />
     </div>
   </div>

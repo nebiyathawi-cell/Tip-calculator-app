@@ -31,7 +31,7 @@ function PeopleInput({ people, setPeople }: PeopleInputProps) {
   value={people}
   onChange={(event) => setPeople(Number(event.target.value))}
   aria-invalid={isInvalid}
-  className={`w-full rounded-md bg-[#f3f8fb] py-2 pl-10 pr-4 text-right text-xl font-bold text-[#00494d] outline-none focus:ring-2 ${
+  className={`w-full cursor-pointer rounded-md bg-[#f3f8fb] py-2 pl-10 pr-4 text-right text-xl font-bold text-[#00494d] outline-none focus:ring-2 ${
     isInvalid
       ? "border-2 border-red-500 focus:ring-red-500"
       : "border-2 border-transparent focus:ring-[#26c0ab]"
