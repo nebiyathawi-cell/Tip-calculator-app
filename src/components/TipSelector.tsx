@@ -5,55 +5,37 @@ type TipSelectorProps = {
 };
 function TipSelector({ tipPercentage, setTipPercentage }: TipSelectorProps) {
   return (
-    <div>
-      <label>Select Tip %</label>
+  <div className="flex flex-col gap-3">
+    <label className="font-bold text-[#5e7a7d]">
+      Select Tip %
+    </label>
 
-      <div>
+    <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      {[5, 10, 15, 25, 50].map((tip) => (
         <button
-  type="button"
-  className={tipPercentage === 5 ? "selected" : ""}
-  onClick={() => setTipPercentage(5)}
->
-  5%
-</button>
-        <button
-  type="button"
-  className={tipPercentage === 10 ? "selected" : ""}
-  onClick={() => setTipPercentage(10)}
->
-  10%
-</button>
-        <button
-  type="button"
-  className={tipPercentage === 15 ? "selected" : ""}
-  onClick={() => setTipPercentage(15)}
->
-  15%
-</button>
-        <button
-  type="button"
-  className={tipPercentage === 25 ? "selected" : ""}
-  onClick={() => setTipPercentage(25)}
->
-  25%
-</button>
-        <button
-  type="button"
-  className={tipPercentage === 50 ? "selected" : ""}
-  onClick={() => setTipPercentage(50)}
->
-  50%
-</button>
-        <input
-  type="number"
-  placeholder="Custom"
-  min="0"
-  value={tipPercentage === 0 ? "" : tipPercentage}
-  onChange={(event) => setTipPercentage(Number(event.target.value))}
-/>
-      </div>
+          key={tip}
+          type="button"
+          onClick={() => setTipPercentage(tip)}
+          className={`rounded-md py-2 text-xl font-bold transition ${
+            tipPercentage === tip
+              ? "bg-[#26c0ab] text-[#00494d]"
+              : "bg-[#00494d] text-white hover:bg-[#9fe8df] hover:text-[#00494d]"
+          }`}
+        >
+          {tip}%
+        </button>
+      ))}
+
+      <input
+        type="number"
+        placeholder="Custom"
+        value={tipPercentage === 0 ? "" : tipPercentage}
+        onChange={(event) => setTipPercentage(Number(event.target.value))}
+        className="min-w-0 rounded-md bg-[#f3f8fb] px-2 py-2 text-center font-bold text-[#00494d] outline-none focus:ring-2 focus:ring-[#26c0ab]"
+      />
     </div>
-  )
+  </div>
+);
 }
 
 export default TipSelector

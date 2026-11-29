@@ -21,7 +21,7 @@ function InputSection({
   
  
   return (
-    <section>
+    <section className="flex flex-col gap-8">
       <BillInput bill={bill}
   setBill={setBill}
       />
