@@ -45,9 +45,11 @@ function TipSelector({ tipPercentage, setTipPercentage }: TipSelectorProps) {
   50%
 </button>
         <input
-          type="number"
-          placeholder="Custom"
-        />
+  type="number"
+  placeholder="Custom"
+  value={tipPercentage === 0 ? "" : tipPercentage}
+  onChange={(event) => setTipPercentage(Number(event.target.value))}
+/>
       </div>
     </div>
   )
