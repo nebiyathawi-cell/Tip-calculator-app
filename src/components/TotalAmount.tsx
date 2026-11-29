@@ -1,14 +1,14 @@
+
 type TotalAmountProps = {
- totalAmount : number;
-  setTotalAmount: (value: number) => void;
+  amount: number;
 };
 
 
-function TotalAmount({totalAmount ,  setTotalAmount }: TotalAmountProps ){
+function TotalAmount({ amount }: TotalAmountProps){
     return <div>
 <h2>TotalAmount</h2>
       <p>/ person</p>
-      <p>$0.00</p>
+      <p>${amount.toFixed(2)}</p>
 
     </div>
 }

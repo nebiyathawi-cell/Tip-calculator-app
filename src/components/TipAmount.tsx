@@ -10,7 +10,7 @@ function TipAmount({ amount }: TipAmountProps)  {
     <div>
       <h2>TipAmount</h2>
       <p>/person</p>
-      <p>$0.00</p>
+      <p>${amount.toFixed(2)}</p>
       </div>
   )
 }
