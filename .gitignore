@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Files I don't want to push
+AGENTS.md
+src/App.css
+style-guide.md
+public/favicon.svg
+icons.svg
