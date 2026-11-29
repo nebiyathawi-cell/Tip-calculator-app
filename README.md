@@ -1,75 +1,71 @@
-# React + TypeScript + Vite
+# Tip Calculator App
+![Tip Calculator App](./Screenshot%20(95).png)
+A responsive tip calculator built with React and TypeScript. It helps users calculate the tip amount and total bill per person based on the bill amount, selected tip percentage, and number of people.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-![](./screenshot.jpg)
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Enter the total bill amount.
+- Select a predefined tip percentage.
+- Enter a custom tip percentage.
+- Specify the number of people sharing the bill.
+- Calculate the tip amount per person.
+- Calculate the total amount per person.
+- Validate the number of people to prevent division by zero.
+- Reset all inputs and results.
+- Responsive layout for different screen sizes.
 
-## React Compiler
+## Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- TypeScript
+- Vite
+- Tailwind CSS (Play CDN)
+- Lucide React
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+To run this project locally:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 1. Clone the repository
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/nebiyathawi-cell/Tip-calculator-app.git
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+### 2. Navigate to the project directory
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd Tip-calculator-app
 ```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## What I Learned
+
+- Building reusable React components.
+- Managing shared state with React's `useState` hook.
+- Passing data and functions between components using props.
+- Using TypeScript to define component prop types.
+- Handling user input and events.
+- Performing calculations based on user input.
+- Creating responsive layouts with Tailwind CSS.
+
+## Acknowledgements
+
+Challenge from [Frontend Mentor](https://www.frontendmentor.io/).
+
+## Author
+
+GitHub: [@nebiyathawi-cell](https://github.com/nebiyathawi-cell)
