@@ -11,30 +11,35 @@ function TipSelector({ tipPercentage, setTipPercentage }: TipSelectorProps) {
       <div>
         <button
   type="button"
+  className={tipPercentage === 5 ? "selected" : ""}
   onClick={() => setTipPercentage(5)}
 >
   5%
 </button>
         <button
   type="button"
+  className={tipPercentage === 10 ? "selected" : ""}
   onClick={() => setTipPercentage(10)}
 >
   10%
 </button>
         <button
   type="button"
+  className={tipPercentage === 15 ? "selected" : ""}
   onClick={() => setTipPercentage(15)}
 >
   15%
 </button>
         <button
   type="button"
+  className={tipPercentage === 25 ? "selected" : ""}
   onClick={() => setTipPercentage(25)}
 >
   25%
 </button>
         <button
   type="button"
+  className={tipPercentage === 50 ? "selected" : ""}
   onClick={() => setTipPercentage(50)}
 >
   50%
