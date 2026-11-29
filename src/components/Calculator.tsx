@@ -9,10 +9,11 @@ function Calculator() {
   const [bill, setBill] = useState(0);
   const [tipPercentage, setTipPercentage] = useState(0);
   const [people, setPeople] = useState(1);
+ 
   return (
     <section>
       <h2>Calculator</h2>
-      <InputSection bill={bill} setBill={setBill} />
+      <InputSection bill={bill} setBill={setBill} /> 
       <ResultsSection />
       <TipAmount />
       <TotalAmount />

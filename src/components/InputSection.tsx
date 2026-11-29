@@ -1,7 +1,14 @@
 import BillInput from "./BillInput";
 import TipSelector from "./TipSelector";
 import PeopleInput from "./PeopleInput";
-function InputSection() {
+   type InputSectionProps = {
+    bill: number; 
+    setBill:  (value:number) =>  void
+  }
+
+function InputSection({ bill,setBill }:
+  Inout 
+) {
   return (
     <section>
       <BillInput />
