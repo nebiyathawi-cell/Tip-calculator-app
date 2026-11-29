@@ -1,4 +1,11 @@
-function TipAmount() {
+type TipAmountProps = {
+  amount: number;
+};
+
+
+
+
+function TipAmount({ amount }: TipAmountProps)  {
   return (
     <div>
       <h2>TipAmount</h2>

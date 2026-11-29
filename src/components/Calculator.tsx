@@ -9,7 +9,13 @@ function Calculator() {
   const [bill, setBill] = useState(0);
   const [tipPercentage, setTipPercentage] = useState(0);
   const [people, setPeople] = useState(1);
- 
+ const tipAmount = people > 0
+  ? (bill * (tipPercentage / 100)) / people
+  : 0;
+const totalAmount = people > 0
+  ? (bill + bill * (tipPercentage / 100)) / people
+  : 0;
+
   return (
     <section>
       <h2>Calculator</h2>
@@ -19,10 +25,11 @@ function Calculator() {
       setTipPercentage ={setTipPercentage}
       people={people} setPeople={setPeople}/> 
       
-      <ResultsSection />
-      <TipAmount />
-      <TotalAmount />
-      <ResetButton />
+      <ResultsSection
+  tipAmount={tipAmount}
+  totalAmount={totalAmount}
+/>
+      
     </section>
   );
 }

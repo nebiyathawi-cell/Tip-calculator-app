@@ -6,6 +6,8 @@ import PeopleInput from "./PeopleInput";
     setBill:  (value:number) =>  void;
     tipPercentage:number;
     setTipPercentage:(value:number) => void;
+    people: number;
+setPeople: (value: number) => void;
   };
 
 function InputSection({
@@ -13,6 +15,8 @@ function InputSection({
   setBill,
   tipPercentage,
   setTipPercentage,
+  people,
+  setPeople
 }: InputSectionProps) {
   
  
@@ -25,7 +29,10 @@ function InputSection({
   tipPercentage={tipPercentage}
   setTipPercentage={setTipPercentage}
 />
-      <PeopleInput />
+      <PeopleInput
+  people={people}
+  setPeople={setPeople}
+/>
       
     </section>
   );
