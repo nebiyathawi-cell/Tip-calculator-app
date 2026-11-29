@@ -13,7 +13,12 @@ function Calculator() {
   return (
     <section>
       <h2>Calculator</h2>
-      <InputSection bill={bill} setBill={setBill} /> 
+      <InputSection 
+      bill={bill} setBill={setBill} 
+      tipPercentage ={tipPercentage} 
+      setTipPercentage ={setTipPercentage}
+      people={people} setPeople={setPeople}/> 
+      
       <ResultsSection />
       <TipAmount />
       <TotalAmount />

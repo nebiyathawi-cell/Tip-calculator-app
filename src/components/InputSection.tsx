@@ -3,16 +3,28 @@ import TipSelector from "./TipSelector";
 import PeopleInput from "./PeopleInput";
    type InputSectionProps = {
     bill: number; 
-    setBill:  (value:number) =>  void
-  }
+    setBill:  (value:number) =>  void;
+    tipPercentage:number;
+    setTipPercentage:(value:number) => void;
+  };
 
-function InputSection({ bill,setBill }:
-  Inout 
-) {
+function InputSection({
+  bill,
+  setBill,
+  tipPercentage,
+  setTipPercentage,
+}: InputSectionProps) {
+  
+ 
   return (
     <section>
-      <BillInput />
-      <TipSelector />
+      <BillInput bill={bill}
+  setBill={setBill}
+      />
+      <TipSelector
+  tipPercentage={tipPercentage}
+  setTipPercentage={setTipPercentage}
+/>
       <PeopleInput />
       
     </section>
